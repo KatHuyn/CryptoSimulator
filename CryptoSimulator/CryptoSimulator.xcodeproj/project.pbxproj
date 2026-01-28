@@ -1,0 +1,788 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F70178242F1F131400FD5786 /* MarketViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F70178232F1F131400FD5786 /* MarketViewModel.swift */; };
+		F70178272F1F139100FD5786 /* Color+Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F70178262F1F139100FD5786 /* Color+Theme.swift */; };
+		F70870E52F20CA5800E3DF86 /* CryptoAPIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F70870E42F20CA5800E3DF86 /* CryptoAPIService.swift */; };
+		F70A90C62F1FB7F20043B49D /* ConfirmationSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F70A90C22F1FB7F20043B49D /* ConfirmationSheetView.swift */; };
+		F70A90C72F1FB7F20043B49D /* EquityCurveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F70A90C32F1FB7F20043B49D /* EquityCurveView.swift */; };
+		F70A90C92F1FB7F20043B49D /* OrderBookView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F70A90C52F1FB7F20043B49D /* OrderBookView.swift */; };
+		F70A90CB2F1FC7B50043B49D /* LimitOrder.swift in Sources */ = {isa = PBXBuildFile; fileRef = F70A90CA2F1FC7B50043B49D /* LimitOrder.swift */; };
+		F70A90CD2F1FC7CF0043B49D /* LimitOrderViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F70A90CC2F1FC7CE0043B49D /* LimitOrderViewModel.swift */; };
+		F713DED72F21B6AD006ABA02 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = F713DED62F21B6AD006ABA02 /* GoogleService-Info.plist */; };
+		F7280C432F18F82F00A826A7 /* FirebaseFirestoreSwift in Frameworks */ = {isa = PBXBuildFile; productRef = F7280C422F18F82F00A826A7 /* FirebaseFirestoreSwift */; };
+		F72CBEEF2F20E28E0014EB38 /* BinanceWebSocketService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F72CBEEE2F20E28E0014EB38 /* BinanceWebSocketService.swift */; };
+		F74FB7382F20B08B00DB4569 /* TradeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F74FB7372F20B08B00DB4569 /* TradeView.swift */; };
+		F7BAB4782F18919A00A727C0 /* CryptoSimulatorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7BAB4772F18919A00A727C0 /* CryptoSimulatorApp.swift */; };
+		F7BAB47A2F18919A00A727C0 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7BAB4792F18919A00A727C0 /* ContentView.swift */; };
+		F7BAB47C2F18919C00A727C0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F7BAB47B2F18919C00A727C0 /* Assets.xcassets */; };
+		F7BAB47F2F18919C00A727C0 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F7BAB47E2F18919C00A727C0 /* Preview Assets.xcassets */; };
+		F7BAB4932F18919C00A727C0 /* CryptoSimulatorUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7BAB4922F18919C00A727C0 /* CryptoSimulatorUITests.swift */; };
+		F7BAB4952F18919C00A727C0 /* CryptoSimulatorUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7BAB4942F18919C00A727C0 /* CryptoSimulatorUITestsLaunchTests.swift */; };
+		F7BAB4A52F18959100A727C0 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = F7BAB4A42F18959100A727C0 /* FirebaseAuth */; };
+		F7BAB4A72F18959100A727C0 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = F7BAB4A62F18959100A727C0 /* FirebaseFirestore */; };
+		F7BAB4BF2F18978100A727C0 /* Cryptocurrency.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7BAB4BB2F18978100A727C0 /* Cryptocurrency.swift */; };
+		F7BAB4C02F18978100A727C0 /* Holding.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7BAB4BC2F18978100A727C0 /* Holding.swift */; };
+		F7BAB4C12F18978100A727C0 /* Transaction.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7BAB4BD2F18978100A727C0 /* Transaction.swift */; };
+		F7BAB4C22F18978100A727C0 /* UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7BAB4BE2F18978100A727C0 /* UserProfile.swift */; };
+		F7BAB4C72F18979900A727C0 /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7BAB4C42F18979900A727C0 /* AuthViewModel.swift */; };
+		F7BAB4C92F18979A00A727C0 /* PortfolioViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7BAB4C62F18979900A727C0 /* PortfolioViewModel.swift */; };
+		F7F7020A2F205F5E005B06AC /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7F701FB2F205F5E005B06AC /* LoginView.swift */; };
+		F7F7020B2F205F5E005B06AC /* RegisterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7F701FC2F205F5E005B06AC /* RegisterView.swift */; };
+		F7F702102F205F5E005B06AC /* CryptoRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7F702022F205F5E005B06AC /* CryptoRowView.swift */; };
+		F7F702112F205F5E005B06AC /* HoldingRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7F702032F205F5E005B06AC /* HoldingRowView.swift */; };
+		F7F702122F205F5E005B06AC /* MarketView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7F702042F205F5E005B06AC /* MarketView.swift */; };
+		F7F702132F205F5E005B06AC /* NewsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7F702052F205F5E005B06AC /* NewsView.swift */; };
+		F7F702142F205F5E005B06AC /* PortfolioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7F702062F205F5E005B06AC /* PortfolioView.swift */; };
+		F7F702152F205F5E005B06AC /* PriceChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7F702072F205F5E005B06AC /* PriceChartView.swift */; };
+		F7F702172F205F5E005B06AC /* TransactionHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7F702092F205F5E005B06AC /* TransactionHistoryView.swift */; };
+		F7F7023B2F20611E005B06AC /* CryptoSimulatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7BAB4882F18919C00A727C0 /* CryptoSimulatorTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F7BAB4852F18919C00A727C0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7BAB46C2F18919A00A727C0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7BAB4732F18919A00A727C0;
+			remoteInfo = CryptoSimulator;
+		};
+		F7BAB48F2F18919C00A727C0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F7BAB46C2F18919A00A727C0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F7BAB4732F18919A00A727C0;
+			remoteInfo = CryptoSimulator;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		F70178232F1F131400FD5786 /* MarketViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MarketViewModel.swift; sourceTree = "<group>"; };
+		F70178262F1F139100FD5786 /* Color+Theme.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "Color+Theme.swift"; sourceTree = "<group>"; };
+		F70870E42F20CA5800E3DF86 /* CryptoAPIService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CryptoAPIService.swift; sourceTree = "<group>"; };
+		F70A90C22F1FB7F20043B49D /* ConfirmationSheetView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ConfirmationSheetView.swift; sourceTree = "<group>"; };
+		F70A90C32F1FB7F20043B49D /* EquityCurveView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EquityCurveView.swift; sourceTree = "<group>"; };
+		F70A90C52F1FB7F20043B49D /* OrderBookView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = OrderBookView.swift; sourceTree = "<group>"; };
+		F70A90CA2F1FC7B50043B49D /* LimitOrder.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LimitOrder.swift; sourceTree = "<group>"; };
+		F70A90CC2F1FC7CE0043B49D /* LimitOrderViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LimitOrderViewModel.swift; sourceTree = "<group>"; };
+		F713DED62F21B6AD006ABA02 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "GoogleService-Info.plist"; sourceTree = SOURCE_ROOT; };
+		F72CBEEE2F20E28E0014EB38 /* BinanceWebSocketService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BinanceWebSocketService.swift; sourceTree = "<group>"; };
+		F74FB7372F20B08B00DB4569 /* TradeView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TradeView.swift; sourceTree = "<group>"; };
+		F7BAB4742F18919A00A727C0 /* CryptoSimulator.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CryptoSimulator.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F7BAB4772F18919A00A727C0 /* CryptoSimulatorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CryptoSimulatorApp.swift; sourceTree = "<group>"; };
+		F7BAB4792F18919A00A727C0 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F7BAB47B2F18919C00A727C0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F7BAB47E2F18919C00A727C0 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		F7BAB4842F18919C00A727C0 /* CryptoSimulatorTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CryptoSimulatorTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F7BAB4882F18919C00A727C0 /* CryptoSimulatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CryptoSimulatorTests.swift; sourceTree = "<group>"; };
+		F7BAB48E2F18919C00A727C0 /* CryptoSimulatorUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CryptoSimulatorUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F7BAB4922F18919C00A727C0 /* CryptoSimulatorUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CryptoSimulatorUITests.swift; sourceTree = "<group>"; };
+		F7BAB4942F18919C00A727C0 /* CryptoSimulatorUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CryptoSimulatorUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		F7BAB4BB2F18978100A727C0 /* Cryptocurrency.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Cryptocurrency.swift; sourceTree = "<group>"; };
+		F7BAB4BC2F18978100A727C0 /* Holding.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Holding.swift; sourceTree = "<group>"; };
+		F7BAB4BD2F18978100A727C0 /* Transaction.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Transaction.swift; sourceTree = "<group>"; };
+		F7BAB4BE2F18978100A727C0 /* UserProfile.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = UserProfile.swift; sourceTree = "<group>"; };
+		F7BAB4C42F18979900A727C0 /* AuthViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		F7BAB4C62F18979900A727C0 /* PortfolioViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PortfolioViewModel.swift; sourceTree = "<group>"; };
+		F7F701FB2F205F5E005B06AC /* LoginView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		F7F701FC2F205F5E005B06AC /* RegisterView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RegisterView.swift; sourceTree = "<group>"; };
+		F7F702022F205F5E005B06AC /* CryptoRowView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CryptoRowView.swift; sourceTree = "<group>"; };
+		F7F702032F205F5E005B06AC /* HoldingRowView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HoldingRowView.swift; sourceTree = "<group>"; };
+		F7F702042F205F5E005B06AC /* MarketView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MarketView.swift; sourceTree = "<group>"; };
+		F7F702052F205F5E005B06AC /* NewsView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NewsView.swift; sourceTree = "<group>"; };
+		F7F702062F205F5E005B06AC /* PortfolioView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PortfolioView.swift; sourceTree = "<group>"; };
+		F7F702072F205F5E005B06AC /* PriceChartView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PriceChartView.swift; sourceTree = "<group>"; };
+		F7F702092F205F5E005B06AC /* TransactionHistoryView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TransactionHistoryView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F7BAB4712F18919A00A727C0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F7BAB4A52F18959100A727C0 /* FirebaseAuth in Frameworks */,
+				F7BAB4A72F18959100A727C0 /* FirebaseFirestore in Frameworks */,
+				F7280C432F18F82F00A826A7 /* FirebaseFirestoreSwift in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7BAB4812F18919C00A727C0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7BAB48B2F18919C00A727C0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F70178252F1F139100FD5786 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				F70178262F1F139100FD5786 /* Color+Theme.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		F70870E32F20CA5800E3DF86 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F72CBEEE2F20E28E0014EB38 /* BinanceWebSocketService.swift */,
+				F70870E42F20CA5800E3DF86 /* CryptoAPIService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		F70A90C12F1FB7F20043B49D /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				F70A90C22F1FB7F20043B49D /* ConfirmationSheetView.swift */,
+				F70A90C32F1FB7F20043B49D /* EquityCurveView.swift */,
+				F70A90C52F1FB7F20043B49D /* OrderBookView.swift */,
+			);
+			name = Components;
+			path = Views/Components;
+			sourceTree = "<group>";
+		};
+		F7BAB46B2F18919A00A727C0 = {
+			isa = PBXGroup;
+			children = (
+				F7BAB4762F18919A00A727C0 /* CryptoSimulator */,
+				F7BAB4872F18919C00A727C0 /* CryptoSimulatorTests */,
+				F7BAB4912F18919C00A727C0 /* CryptoSimulatorUITests */,
+				F7BAB4752F18919A00A727C0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F7BAB4752F18919A00A727C0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F7BAB4742F18919A00A727C0 /* CryptoSimulator.app */,
+				F7BAB4842F18919C00A727C0 /* CryptoSimulatorTests.xctest */,
+				F7BAB48E2F18919C00A727C0 /* CryptoSimulatorUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F7BAB4762F18919A00A727C0 /* CryptoSimulator */ = {
+			isa = PBXGroup;
+			children = (
+				F713DED62F21B6AD006ABA02 /* GoogleService-Info.plist */,
+				F70870E32F20CA5800E3DF86 /* Services */,
+				F7F701F92F205F5D005B06AC /* Views */,
+				F70A90C12F1FB7F20043B49D /* Components */,
+				F70178252F1F139100FD5786 /* Extensions */,
+				F7BAB4C32F18979900A727C0 /* ViewModels */,
+				F7BAB4BA2F18978000A727C0 /* Models */,
+				F7BAB4772F18919A00A727C0 /* CryptoSimulatorApp.swift */,
+				F7BAB4792F18919A00A727C0 /* ContentView.swift */,
+				F7BAB47B2F18919C00A727C0 /* Assets.xcassets */,
+				F7BAB47D2F18919C00A727C0 /* Preview Content */,
+			);
+			path = CryptoSimulator;
+			sourceTree = "<group>";
+		};
+		F7BAB47D2F18919C00A727C0 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				F7BAB47E2F18919C00A727C0 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		F7BAB4872F18919C00A727C0 /* CryptoSimulatorTests */ = {
+			isa = PBXGroup;
+			children = (
+				F7BAB4882F18919C00A727C0 /* CryptoSimulatorTests.swift */,
+			);
+			path = CryptoSimulatorTests;
+			sourceTree = "<group>";
+		};
+		F7BAB4912F18919C00A727C0 /* CryptoSimulatorUITests */ = {
+			isa = PBXGroup;
+			children = (
+				F7BAB4922F18919C00A727C0 /* CryptoSimulatorUITests.swift */,
+				F7BAB4942F18919C00A727C0 /* CryptoSimulatorUITestsLaunchTests.swift */,
+			);
+			path = CryptoSimulatorUITests;
+			sourceTree = "<group>";
+		};
+		F7BAB4BA2F18978000A727C0 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F70A90CA2F1FC7B50043B49D /* LimitOrder.swift */,
+				F7BAB4BB2F18978100A727C0 /* Cryptocurrency.swift */,
+				F7BAB4BC2F18978100A727C0 /* Holding.swift */,
+				F7BAB4BD2F18978100A727C0 /* Transaction.swift */,
+				F7BAB4BE2F18978100A727C0 /* UserProfile.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		F7BAB4C32F18979900A727C0 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				F70178232F1F131400FD5786 /* MarketViewModel.swift */,
+				F70A90CC2F1FC7CE0043B49D /* LimitOrderViewModel.swift */,
+				F7BAB4C42F18979900A727C0 /* AuthViewModel.swift */,
+				F7BAB4C62F18979900A727C0 /* PortfolioViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		F7F701F92F205F5D005B06AC /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F7F701FA2F205F5E005B06AC /* Auth */,
+				F7F702022F205F5E005B06AC /* CryptoRowView.swift */,
+				F7F702032F205F5E005B06AC /* HoldingRowView.swift */,
+				F7F702042F205F5E005B06AC /* MarketView.swift */,
+				F7F702052F205F5E005B06AC /* NewsView.swift */,
+				F74FB7372F20B08B00DB4569 /* TradeView.swift */,
+				F7F702062F205F5E005B06AC /* PortfolioView.swift */,
+				F7F702072F205F5E005B06AC /* PriceChartView.swift */,
+				F7F702092F205F5E005B06AC /* TransactionHistoryView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		F7F701FA2F205F5E005B06AC /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				F7F701FB2F205F5E005B06AC /* LoginView.swift */,
+				F7F701FC2F205F5E005B06AC /* RegisterView.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F7BAB4732F18919A00A727C0 /* CryptoSimulator */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F7BAB4982F18919C00A727C0 /* Build configuration list for PBXNativeTarget "CryptoSimulator" */;
+			buildPhases = (
+				F7BAB4702F18919A00A727C0 /* Sources */,
+				F7BAB4712F18919A00A727C0 /* Frameworks */,
+				F7BAB4722F18919A00A727C0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CryptoSimulator;
+			packageProductDependencies = (
+				F7BAB4A42F18959100A727C0 /* FirebaseAuth */,
+				F7BAB4A62F18959100A727C0 /* FirebaseFirestore */,
+				F7280C422F18F82F00A826A7 /* FirebaseFirestoreSwift */,
+			);
+			productName = CryptoSimulator;
+			productReference = F7BAB4742F18919A00A727C0 /* CryptoSimulator.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F7BAB4832F18919C00A727C0 /* CryptoSimulatorTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F7BAB49B2F18919C00A727C0 /* Build configuration list for PBXNativeTarget "CryptoSimulatorTests" */;
+			buildPhases = (
+				F7BAB4802F18919C00A727C0 /* Sources */,
+				F7BAB4812F18919C00A727C0 /* Frameworks */,
+				F7BAB4822F18919C00A727C0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F7BAB4862F18919C00A727C0 /* PBXTargetDependency */,
+			);
+			name = CryptoSimulatorTests;
+			productName = CryptoSimulatorTests;
+			productReference = F7BAB4842F18919C00A727C0 /* CryptoSimulatorTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F7BAB48D2F18919C00A727C0 /* CryptoSimulatorUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F7BAB49E2F18919C00A727C0 /* Build configuration list for PBXNativeTarget "CryptoSimulatorUITests" */;
+			buildPhases = (
+				F7BAB48A2F18919C00A727C0 /* Sources */,
+				F7BAB48B2F18919C00A727C0 /* Frameworks */,
+				F7BAB48C2F18919C00A727C0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F7BAB4902F18919C00A727C0 /* PBXTargetDependency */,
+			);
+			name = CryptoSimulatorUITests;
+			productName = CryptoSimulatorUITests;
+			productReference = F7BAB48E2F18919C00A727C0 /* CryptoSimulatorUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F7BAB46C2F18919A00A727C0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1320;
+				LastUpgradeCheck = 1320;
+				TargetAttributes = {
+					F7BAB4732F18919A00A727C0 = {
+						CreatedOnToolsVersion = 13.2.1;
+					};
+					F7BAB4832F18919C00A727C0 = {
+						CreatedOnToolsVersion = 13.2.1;
+						TestTargetID = F7BAB4732F18919A00A727C0;
+					};
+					F7BAB48D2F18919C00A727C0 = {
+						CreatedOnToolsVersion = 13.2.1;
+						TestTargetID = F7BAB4732F18919A00A727C0;
+					};
+				};
+			};
+			buildConfigurationList = F7BAB46F2F18919A00A727C0 /* Build configuration list for PBXProject "CryptoSimulator" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F7BAB46B2F18919A00A727C0;
+			packageReferences = (
+				F7BAB4A12F18959100A727C0 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			productRefGroup = F7BAB4752F18919A00A727C0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F7BAB4732F18919A00A727C0 /* CryptoSimulator */,
+				F7BAB4832F18919C00A727C0 /* CryptoSimulatorTests */,
+				F7BAB48D2F18919C00A727C0 /* CryptoSimulatorUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F7BAB4722F18919A00A727C0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F7BAB47F2F18919C00A727C0 /* Preview Assets.xcassets in Resources */,
+				F7BAB47C2F18919C00A727C0 /* Assets.xcassets in Resources */,
+				F713DED72F21B6AD006ABA02 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7BAB4822F18919C00A727C0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7BAB48C2F18919C00A727C0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F7BAB4702F18919A00A727C0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F7F702172F205F5E005B06AC /* TransactionHistoryView.swift in Sources */,
+				F7F702132F205F5E005B06AC /* NewsView.swift in Sources */,
+				F70870E52F20CA5800E3DF86 /* CryptoAPIService.swift in Sources */,
+				F70178242F1F131400FD5786 /* MarketViewModel.swift in Sources */,
+				F7F702112F205F5E005B06AC /* HoldingRowView.swift in Sources */,
+				F70A90C92F1FB7F20043B49D /* OrderBookView.swift in Sources */,
+				F7BAB4C92F18979A00A727C0 /* PortfolioViewModel.swift in Sources */,
+				F7BAB4C22F18978100A727C0 /* UserProfile.swift in Sources */,
+				F70178272F1F139100FD5786 /* Color+Theme.swift in Sources */,
+				F7F7020B2F205F5E005B06AC /* RegisterView.swift in Sources */,
+				F7F702102F205F5E005B06AC /* CryptoRowView.swift in Sources */,
+				F7BAB4C72F18979900A727C0 /* AuthViewModel.swift in Sources */,
+				F7F702122F205F5E005B06AC /* MarketView.swift in Sources */,
+				F7BAB4C12F18978100A727C0 /* Transaction.swift in Sources */,
+				F70A90C62F1FB7F20043B49D /* ConfirmationSheetView.swift in Sources */,
+				F7BAB4C02F18978100A727C0 /* Holding.swift in Sources */,
+				F72CBEEF2F20E28E0014EB38 /* BinanceWebSocketService.swift in Sources */,
+				F7BAB47A2F18919A00A727C0 /* ContentView.swift in Sources */,
+				F70A90C72F1FB7F20043B49D /* EquityCurveView.swift in Sources */,
+				F7BAB4BF2F18978100A727C0 /* Cryptocurrency.swift in Sources */,
+				F74FB7382F20B08B00DB4569 /* TradeView.swift in Sources */,
+				F7BAB4782F18919A00A727C0 /* CryptoSimulatorApp.swift in Sources */,
+				F70A90CD2F1FC7CF0043B49D /* LimitOrderViewModel.swift in Sources */,
+				F70A90CB2F1FC7B50043B49D /* LimitOrder.swift in Sources */,
+				F7F702142F205F5E005B06AC /* PortfolioView.swift in Sources */,
+				F7F7020A2F205F5E005B06AC /* LoginView.swift in Sources */,
+				F7F702152F205F5E005B06AC /* PriceChartView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7BAB4802F18919C00A727C0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F7F7023B2F20611E005B06AC /* CryptoSimulatorTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7BAB48A2F18919C00A727C0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F7BAB4952F18919C00A727C0 /* CryptoSimulatorUITestsLaunchTests.swift in Sources */,
+				F7BAB4932F18919C00A727C0 /* CryptoSimulatorUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F7BAB4862F18919C00A727C0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7BAB4732F18919A00A727C0 /* CryptoSimulator */;
+			targetProxy = F7BAB4852F18919C00A727C0 /* PBXContainerItemProxy */;
+		};
+		F7BAB4902F18919C00A727C0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F7BAB4732F18919A00A727C0 /* CryptoSimulator */;
+			targetProxy = F7BAB48F2F18919C00A727C0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F7BAB4962F18919C00A727C0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F7BAB4972F18919C00A727C0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F7BAB4992F18919C00A727C0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"CryptoSimulator/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.huynhanhkiet.CryptoSimulator;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F7BAB49A2F18919C00A727C0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"CryptoSimulator/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.huynhanhkiet.CryptoSimulator;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		F7BAB49C2F18919C00A727C0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = KatHuyn.CryptoSimulatorTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CryptoSimulator.app/CryptoSimulator";
+			};
+			name = Debug;
+		};
+		F7BAB49D2F18919C00A727C0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = KatHuyn.CryptoSimulatorTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CryptoSimulator.app/CryptoSimulator";
+			};
+			name = Release;
+		};
+		F7BAB49F2F18919C00A727C0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = KatHuyn.CryptoSimulatorUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = CryptoSimulator;
+			};
+			name = Debug;
+		};
+		F7BAB4A02F18919C00A727C0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = KatHuyn.CryptoSimulatorUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = CryptoSimulator;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F7BAB46F2F18919A00A727C0 /* Build configuration list for PBXProject "CryptoSimulator" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F7BAB4962F18919C00A727C0 /* Debug */,
+				F7BAB4972F18919C00A727C0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F7BAB4982F18919C00A727C0 /* Build configuration list for PBXNativeTarget "CryptoSimulator" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F7BAB4992F18919C00A727C0 /* Debug */,
+				F7BAB49A2F18919C00A727C0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F7BAB49B2F18919C00A727C0 /* Build configuration list for PBXNativeTarget "CryptoSimulatorTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F7BAB49C2F18919C00A727C0 /* Debug */,
+				F7BAB49D2F18919C00A727C0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F7BAB49E2F18919C00A727C0 /* Build configuration list for PBXNativeTarget "CryptoSimulatorUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F7BAB49F2F18919C00A727C0 /* Debug */,
+				F7BAB4A02F18919C00A727C0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		F7BAB4A12F18959100A727C0 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		F7280C422F18F82F00A826A7 /* FirebaseFirestoreSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F7BAB4A12F18959100A727C0 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestoreSwift;
+		};
+		F7BAB4A42F18959100A727C0 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F7BAB4A12F18959100A727C0 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		F7BAB4A62F18959100A727C0 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F7BAB4A12F18959100A727C0 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = F7BAB46C2F18919A00A727C0 /* Project object */;
+}
